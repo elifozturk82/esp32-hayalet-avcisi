@@ -9,3 +9,6 @@ akıllı priz simülasyonu (Wokwi).
 - Güç ölçümü potansiyometre, priz ise LED ile temsil edilir
 
 [Simülasyonu çalıştır](https://wokwi.com/projects/484289527256372225)
+
+## Görsel
+![Devre](devre.png)
